@@ -187,9 +187,12 @@ def ascehourly(rfcrp, z, lat, lon, lzn, doy, sct, israd, tavg,
     lat : float
         Latitude of the weather site (decimal degrees)
     lon : float
-        Longitude of the weather site (decimal degrees)
+        Longitude of the weather site, in degrees west of Greenwich
+        (positive west, e.g., 111.97 for Maricopa, Arizona), as in
+        ASCE (2005) Eq. 55 and FAO-56 Eq. 32
     lzn : float
-        Longitude of the center of the local time zone (decimal degrees)
+        Longitude of the center of the local time zone, in degrees
+        west of Greenwich (e.g., 105 for Mountain Standard Time)
     doy : float
         Day number of the year between 1 and 366
     sct : float
