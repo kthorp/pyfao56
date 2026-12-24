@@ -124,8 +124,8 @@ def run(start='2003-001',end='2020-366'):
     #Define Maricopa weather station parameters
     z     = 361.000     #Weather station elevation (z) (m)
     lat   = 33.068941   #Weather station latitude (deg)
-    lon   = -111.972244 #Weather station longitude (deg)
-    lzn   = 105.0000    #Longitude at center of local time zone (deg)
+    lon   = 111.972244  #Weather station longitude (deg west)
+    lzn   = 105.0000    #Longitude at center of local time zone (deg west)
     wndht = 3.00000     #Wind speed measurement height (m)
     fcdo  = 1.0         #Initial cloudiness for ETo
     fcdr  = 1.0         #Initial cloudiness for ETr
@@ -296,16 +296,16 @@ def run(start='2003-001',end='2020-366'):
     rmseETo2 = np.sqrt(np.mean((refetETo-pfaoETo2)**2))
     rmseETr2 = np.sqrt(np.mean((refetETr-pfaoETr2)**2))
 
-    s  = 'The RMSE between refet.py ETo and Ref-ET ETo is ' #0.057 mm
+    s  = 'The RMSE between refet.py ETo and Ref-ET ETo is ' #0.007 mm
     s += '{:6.3f} mm.'.format(rmseETo)
     print(s)
-    s  = 'The RMSE between refet2.py ETo and Ref-ET ETo is ' #0.057 mm
+    s  = 'The RMSE between refet2.py ETo and Ref-ET ETo is ' #0.007 mm
     s += '{:6.3f} mm.'.format(rmseETo2)
     print(s)
-    s  = 'The RMSE between refet.py ETr and Ref-ET ETr is ' #0.070 mm
+    s  = 'The RMSE between refet.py ETr and Ref-ET ETr is ' #0.010 mm
     s += '{:6.3f} mm.'.format(rmseETr)
     print(s)
-    s  = 'The RMSE between refet2.py ETr and Ref-ET ETr is ' #0.070 mm
+    s  = 'The RMSE between refet2.py ETr and Ref-ET ETr is ' #0.010 mm
     s += '{:6.3f} mm.'.format(rmseETr2)
     print(s)
 

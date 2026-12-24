@@ -67,8 +67,8 @@ class RefET2:
             lat    - Latitude of the weather site (decimal degrees)
             latrad - Latitude of the weather site (radians)
             ldelta - Solar declination (radians)
-            lon    - Longitude of the weather site (decimal degrees)
-            lzn    - Longitude at center of local timezone (decimal deg)
+            lon    - Longitude of the weather site (degrees west)
+            lzn    - Longitude at center of local timezone (deg west)
             N      - Daylight hours (h)
             patm   - Mean atmospheric pressure at weather site (kPa)
             psycon - Psychrometric constant (kPa (deg C)^-1)
@@ -426,9 +426,12 @@ class RefET2:
         lat : float
             Latitude of the weather site (decimal degrees)
         lon : float
-            Longitude of the weather site (decimal degrees)
+            Longitude of the weather site, in degrees west of Greenwich
+            (positive west, e.g., 111.97 for Maricopa, Arizona), as in
+            FAO-56 Eq. 32 and ASCE (2005) Eq. 55
         lzn : float
-            Longitude of the center of the local time zone (decimal deg)
+            Longitude of the center of the local time zone, in degrees
+            west of Greenwich (e.g., 105 for Mountain Standard Time)
         doy : float
             Day number of the year between 1 and 366
         sct : float

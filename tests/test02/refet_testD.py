@@ -43,9 +43,9 @@ def run():
     #FAO-56 (2025) Example 4.1 - ETo with hourly data
     hourlyETo = refet2.RefET2()
     lat = 16.0+13.0/60.0 #decimal degrees
-    lon = 16.0+15.0/60.0 #decimal degrees*
-    #Example says West longitude, which should result a negative value.
-    #However, the example calculations use a postive longitude.
+    lon = 16.0+15.0/60.0 #degrees west of Greenwich
+    #FAO-56 Eq. 32 measures Lz and Lm in degrees west of Greenwich,
+    #so 16 deg 15' W is entered as a positive value.
     fcd = 1.35*0.8-0.35
     hourlyETo.hourly(z=8.0, lat=lat, lon=lon, lzn=15., doy=274, sct=2.5,
                      tmean=28., srad=0., rhum=90., wndsp=1.9, csreq='S',
